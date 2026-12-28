@@ -1,5 +1,7 @@
 -r requirements.txt
-pytest-homeassistant-custom-component
+# Floor matches the homeassistant one in requirements.txt. Without it pip backtracks
+# to an ancient release that pins no Home Assistant and pulls in pytest 6.
+pytest-homeassistant-custom-component>=0.13.340
 habluetooth<10  # 10.x drops recover_adapter, still patched by the test plugin
 #==0.13.50
 pre-commit
